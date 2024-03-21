@@ -4,7 +4,6 @@ André Araujo Cizotti || RA: 10409439
 
 Samuel Lopes Pereira || RA:10403767
 
-Giovanni Alves Lavia || RA: 10409448
 
 <hr>
 
@@ -149,11 +148,6 @@ Giovanni Alves Lavia || RA: 10409448
 
 Durante o projeto, decidimos dividir as contribuições de cada um dos integrantes da seguinte maneira:
 
-André ficou encarregado da Parte 1, que consiste na inicialização das contas e alocação de memória para as threads. Essa parte é crucial para garantir que as contas estejam configuradas corretamente antes do início das transferências e que haja memória disponível para as threads.
-Especificamente, André foi responsável por configurar as contas iniciais com um saldo de 100 unidades cada, garantindo um estado inicial consistente para as transações. Além disso, ele foi encarregado de alocar memória suficiente para a pilha das threads, utilizando o tamanho especificado de 64kB para cada uma delas.
+André foi responsável pela Parte 1, que envolveu a inicialização das contas, alocação de memória para as threads e criação das threads de transferência. Ele garantiu que as contas fossem configuradas corretamente antes do início das transferências e alocou memória suficiente para a pilha das threads. Além disso, André iniciou o loop para criar múltiplas threads de transferência, garantindo que cada thread pudesse executar a lógica de transferência de forma independente e paralela.
 
-Samuel assumiu a Parte 2, que consiste na implementação da lógica de transferência de fundos dentro da função transferencia, incluindo a proteção da região crítica com semáforo/mutex.
-Essa parte do código é crítica para garantir a integridade dos dados durante as transferências de fundos entre as contas "from" e "to". Samuel foi responsável por implementar a lógica dentro da função transferência para verificar se o saldo da conta "from" é suficiente para a transferência, e se for, realizar a transferência atualizando os saldos das contas "from" e "to" de forma segura.
-
-Giovanni foi responsável pela Parte 3, que incluiu a inicialização do semáforo/mutex, definição do valor de saldo para transferência, execução das threads e aguardo da conclusão das transações.
-Nessa parte crucial do código, Giovanni inicializou o semáforo ou mutex, garantindo que a região crítica do código fosse protegida contra condições de corrida durante as transferências de fundos. Isso envolveu a chamada da função sem_init para inicializar o semáforo/mutex com os valores adequados para controle de acesso concorrente.
+Samuel ficou encarregado da Parte 2, que consistiu na implementação da lógica de transferência de fundos dentro da função transferencia, incluindo a proteção da região crítica com semáforo/mutex. Ele implementou a lógica para verificar se o saldo da conta from era suficiente para a transferência e, se fosse o caso, realizava a transferência de forma segura, protegendo a região crítica do código contra condições de corrida.
