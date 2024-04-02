@@ -144,6 +144,7 @@ Samuel Lopes Pereira || RA:10403767
 
 <hr>
 Print do resultado:
+
 ![image](https://github.com/andreczz/projSO/assets/145213573/31ffd8e3-ffff-408a-b327-04f981b5ae32)
 
 <hr>
