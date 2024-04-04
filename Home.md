@@ -87,7 +87,15 @@ Samuel Lopes Pereira || RA:10403767
 
 <hr>
 
+### Prints do resultado:
 
+![image](https://github.com/andreczz/projSO/assets/145213573/91ba578f-e170-4ca5-a251-1b0d020f1f03)
+
+![image](https://github.com/andreczz/projSO/assets/145213573/2e9c732f-56f3-4cd7-b8b1-d95923a0f038)
+
+![image](https://github.com/andreczz/projSO/assets/145213573/6fabffaa-88e0-4333-a6e0-3174b46efa08)
+
+![image](https://github.com/andreczz/projSO/assets/145213573/83ac0b66-2368-4bec-a84b-036bae423d07)
 
 <hr>
 
